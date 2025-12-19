@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "369694577970",
+    "project_id": "halamanlogin-2df98",
+    "storage_bucket": "halamanlogin-2df98.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369694577970:android:b76baf8bab3b79254fb32b",
+        "android_client_info": {
+          "package_name": "com.Fikri189.login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAlJRnPVDnge_rGUYybTI6t1VkqpuG61NI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
